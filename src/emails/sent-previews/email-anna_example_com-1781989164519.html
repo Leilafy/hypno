@@ -1,0 +1,187 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+      <meta charset="utf-8">
+      <title>Your Ticket is Approved! - AFRO MYSTIQUE</title>
+      <style>
+        body {
+          background-color: #050505;
+          color: #ffffff;
+          font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+          margin: 0;
+          padding: 0;
+          -webkit-text-size-adjust: none;
+          -ms-text-size-adjust: none;
+        }
+        .wrapper {
+          width: 100%;
+          background-color: #050505;
+          padding: 40px 0;
+        }
+        .container {
+          max-width: 600px;
+          margin: 0 auto;
+          background-color: #0a0a0a;
+          border: 1px solid #FF1E1E;
+          border-radius: 12px;
+          overflow: hidden;
+          box-shadow: 0 0 20px rgba(255, 30, 30, 0.15);
+        }
+        .header {
+          background: linear-gradient(135deg, #0f0c1b, #050505);
+          padding: 30px;
+          text-align: center;
+          border-bottom: 1px solid #1a1a1a;
+        }
+        .header h1 {
+          font-size: 28px;
+          margin: 0 0 10px 0;
+          letter-spacing: 4px;
+          color: #FF1E1E;
+          font-weight: bold;
+        }
+        .header p {
+          font-size: 11px;
+          color: #a0a0a0;
+          margin: 0;
+          letter-spacing: 2px;
+        }
+        .content {
+          padding: 30px;
+        }
+        .intro {
+          font-size: 15px;
+          line-height: 1.6;
+          color: #d0d0d0;
+          margin-bottom: 25px;
+        }
+        .ticket-box {
+          border: 1px dashed #333333;
+          border-radius: 8px;
+          padding: 20px;
+          background-color: #0c0c0e;
+          margin-bottom: 25px;
+        }
+        .ticket-box h2 {
+          font-size: 16px;
+          color: #FF1E1E;
+          margin-top: 0;
+          margin-bottom: 15px;
+          border-bottom: 1px solid #222222;
+          padding-bottom: 8px;
+          text-transform: uppercase;
+        }
+        .detail-row {
+          margin: 8px 0;
+          font-size: 14px;
+        }
+        .detail-label {
+          color: #808080;
+          width: 140px;
+          display: inline-block;
+        }
+        .detail-val {
+          color: #ffffff;
+          font-weight: bold;
+        }
+        .qr-section {
+          text-align: center;
+          padding: 20px;
+          background-color: #050505;
+          border-radius: 8px;
+          margin-bottom: 25px;
+        }
+        .qr-image {
+          width: 200px;
+          height: 200px;
+          border: 4px solid #ffffff;
+          display: inline-block;
+        }
+        .qr-instruction {
+          font-size: 13px;
+          color: #a0a0a0;
+          line-height: 1.5;
+          margin-top: 15px;
+        }
+        .btn-wrapper {
+          text-align: center;
+          margin: 30px 0;
+        }
+        .btn {
+          background-color: #FF1E1E;
+          color: #ffffff;
+          text-decoration: none;
+          padding: 12px 25px;
+          border-radius: 6px;
+          font-weight: bold;
+          font-size: 14px;
+          display: inline-block;
+          letter-spacing: 1px;
+        }
+        .footer {
+          background-color: #030303;
+          padding: 20px;
+          text-align: center;
+          font-size: 11px;
+          color: #505050;
+          border-top: 1px solid #111111;
+          letter-spacing: 1px;
+        }
+      </style>
+    </head>
+    <body>
+      <div class="wrapper">
+        <div class="container">
+          <div class="header">
+            <h1>CONGRATULATIONS!</h1>
+            <p>YOUR HYPNO EVENT WHITELIST APPLICATION IS APPROVED.</p>
+          </div>
+          <div class="content">
+            <div class="intro">
+              Hello <strong>Anna Smith</strong>, your whitelist application has been approved. Below is your event entry ticket:
+            </div>
+            
+            <div class="ticket-box">
+              <h2>Event Details</h2>
+              <div class="detail-row">
+                <span class="detail-label">Event:</span>
+                <span class="detail-val">AFRO MYSTIQUE</span>
+              </div>
+              <div class="detail-row">
+                <span class="detail-label">Date:</span>
+                <span class="detail-val">July 4, 2026 at 10:00 PM</span>
+              </div>
+              <div class="detail-row">
+                <span class="detail-label">Venue:</span>
+                <span class="detail-val">Secret Beach Club, Antalya</span>
+              </div>
+              <div class="detail-row">
+                <span class="detail-label">Extra Guests:</span>
+                <span class="detail-val">+0</span>
+              </div>
+              <div class="detail-row" style="margin-top: 15px;">
+                <span class="detail-label">Ticket Code:</span>
+                <span class="detail-val" style="color: #FF1E1E; font-family: monospace; font-size: 16px;">HYP-TEST-PEND</span>
+              </div>
+            </div>
+
+            <div class="qr-section">
+              <img src="data:image/png;base64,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" alt="QR Code Ticket" class="qr-image" />
+              <div class="qr-instruction">
+                Please display this QR code to the staff at the entrance. This ticket is for single-use only.
+              </div>
+            </div>
+
+            <div class="btn-wrapper">
+              <a href="http://localhost:3000/en/whitelist/status?query=HYP-TEST-PEND" class="btn" target="_blank">Check Ticket Status</a>
+            </div>
+          </div>
+          <div class="footer">
+            HYPNO EVENT • Premium Electronic Music Community • Antalya
+          </div>
+        </div>
+      </div>
+    </body>
+    </html>
+  

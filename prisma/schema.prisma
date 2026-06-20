@@ -1,0 +1,100 @@
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Admin {
+  id           String   @id @default(uuid())
+  email        String   @unique
+  passwordHash String
+  createdAt    DateTime @default(now())
+}
+
+model Event {
+  id            String   @id @default(uuid())
+  slug          String   @unique
+  titleTr       String
+  titleEn       String?
+  titleRu       String?
+  descriptionTr String
+  descriptionEn String?
+  descriptionRu String?
+  venueTr       String
+  venueEn       String?
+  venueRu       String?
+  address       String
+  city          String
+  date          DateTime
+  imageUrl      String
+  lineUp        String   // JSON string of artists/line-up or comma-separated
+  ticketUrl     String?  // Optional external ticket link
+  capacity      Int      @default(500)
+  isPublished   Boolean  @default(false)
+  createdAt     DateTime @default(now())
+  
+  applications  WhitelistApplication[]
+}
+
+model Artist {
+  id       String  @id @default(uuid())
+  name     String
+  imageUrl String
+  bioTr    String
+  bioEn    String?
+  bioRu    String?
+  links    String  // JSON string: { soundcloud, instagram, spotify, youtube }
+  order    Int     @default(0)
+}
+
+model Mix {
+  id        String   @id @default(uuid())
+  title     String
+  platform  String   // "SOUNDCLOUD" | "YOUTUBE"
+  embedUrl  String
+  createdAt DateTime @default(now())
+}
+
+model GalleryItem {
+  id        String   @id @default(uuid())
+  imageUrl  String
+  order     Int      @default(0)
+  createdAt DateTime @default(now())
+}
+
+model WhitelistApplication {
+  id           String    @id @default(uuid())
+  code         String    @unique // E.g., HYP-XXXX-XXXX
+  eventId      String
+  event        Event     @relation(fields: [eventId], references: [id], onDelete: Cascade)
+  firstName    String
+  lastName     String
+  email        String
+  phone        String
+  instagram    String
+  locale       String    @default("tr")
+  guestCount   Int       @default(0) // +1 guest count
+  note         String?
+  status       String    @default("PENDING") // "PENDING", "APPROVED", "REJECTED"
+  qrCodeToken  String?   @unique
+  checkedIn    Boolean   @default(false)
+  checkedInAt  DateTime?
+  createdAt    DateTime  @default(now())
+
+  @@unique([eventId, email]) // Prevent duplicate applications per event
+}
+
+model NewsletterSubscriber {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  createdAt DateTime @default(now())
+}
+
+model Setting {
+  id    String @id @default(uuid())
+  key   String @unique
+  value String
+}

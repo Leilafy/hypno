@@ -1,0 +1,1 @@
+{"version":3,"sources":["../../../../src/app/layout.tsx"],"sourcesContent":["import { ReactNode } from 'react';\n\ntype Props = {\n  children: ReactNode;\n};\n\nexport default function RootLayout({ children }: Props) {\n  return children;\n}\n"],"names":["RootLayout","children"],"mappings":"wDAMe,SAASA,AAAW,UAAEC,CAAQ,CAAS,EACpD,OAAOA,CACT"}

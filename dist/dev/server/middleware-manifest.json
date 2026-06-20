@@ -1,0 +1,38 @@
+{
+  "version": 3,
+  "middleware": {
+    "/": {
+      "files": [
+        "server/edge/chunks/node_modules_next_dist_esm_14z_0rh._.js",
+        "server/edge/chunks/node_modules_next_dist_compiled_0o-uvsb._.js",
+        "server/edge/chunks/node_modules_next_dist_experimental_testmode_0jcje_8._.js",
+        "server/edge/chunks/node_modules_jose_dist_browser_1ajdrxb._.js",
+        "server/edge/chunks/node_modules_0i948i4._.js",
+        "server/edge/chunks/[root-of-the-server]__0jaa8ps._.js",
+        "server/edge/chunks/turbopack-node_modules_next_dist_esm_build_templates_edge-wrapper_1ddaker.js"
+      ],
+      "name": "middleware",
+      "page": "/",
+      "entrypoint": "server/edge/chunks/turbopack-node_modules_next_dist_esm_build_templates_edge-wrapper_1ddaker.js",
+      "matchers": [
+        {
+          "regexp": "^(?:\\/(_next\\/data\\/[^/]{1,}))?(?:\\/((?!api|_next\\/static|_next\\/image|uploads|favicon.ico|.*\\..*).*))(\\.json|\\.rsc|\\.segments\\/.+\\.segment\\.rsc)?[\\/#\\?]?$",
+          "originalSource": "/((?!api|_next/static|_next/image|uploads|favicon.ico|.*\\..*).*)"
+        }
+      ],
+      "wasm": [],
+      "assets": [],
+      "env": {
+        "__NEXT_BUILD_ID": "development",
+        "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "swQ/J4kOjN4cjHcaPQ4zWM5LP360GsEZRqOs2rE9/6E=",
+        "__NEXT_PREVIEW_MODE_ID": "19d642ad434d6fa838ab907b0bcac243",
+        "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "23c513804a7438955a2536c6dfcc2949e7b1c53244f89b8b47fb41f844f51a5e",
+        "__NEXT_PREVIEW_MODE_SIGNING_KEY": "b305f55e497bbbd9b84116b06d27b5c1029f672218d8a65248deaab8a0090d8b"
+      }
+    }
+  },
+  "sortedMiddleware": [
+    "/"
+  ],
+  "functions": {}
+}
